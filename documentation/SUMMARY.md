@@ -3,7 +3,7 @@
 * [Добро пожаловать в Peach Design](README.md)
 
 ## 1. О студии и правилах
-* [Кто мы и чем отличаемся от peachdesign.ru](studio/about.md)
+* [Кто мы и как работаем](studio/about.md)
 * [Частые вопросы (жёсткий FAQ)](studio/faq.md)
 
 ## 2. Продукт, цены и кейсы
